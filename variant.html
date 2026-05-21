@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ЭкоСкупка — скупка и утилизация техники в СПб</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="assets/logo.svg">
+</head>
+<body>
+<a class="back-btn" href="index.html">← Все варианты</a>
+
+<!-- TOP BAR -->
+<div class="topbar"><div class="wrap">
+  <div class="tb-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> Санкт-Петербург, Лиговский пр. 50</div>
+  <div class="tb-item hours"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> Пн–Пт 9:00–19:00 · Сб 10:00–16:00</div>
+  <div class="spacer"></div>
+  <div class="socials" id="topSoc"></div>
+  <span class="phone">+7 (812) 555-00-00</span>
+  <a class="cb">Обратный звонок →</a>
+</div></div>
+
+<!-- HEADER -->
+<header class="header"><div class="wrap">
+  <a class="brand"><img class="logo" src="assets/logo.svg" alt=""><span><b>ЭкоСкупка</b><span>скупка и утилизация техники</span></span></a>
+  <nav class="nav"><a>О компании</a><a class="active">Скупка</a><a>Услуги</a><a>Лицензии</a><a>Контакты</a></nav>
+  <div class="spacer"></div>
+  <button class="btn btn-primary btn-sm">Заказать звонок</button>
+</div></header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-blob b1"></div><div class="hero-blob b2"></div>
+  <div class="wrap">
+    <div>
+      <span class="eyebrow"><span class="dot"></span>СКУПКА И УТИЛИЗАЦИЯ ТЕХНИКИ</span>
+      <h1>Выкупаем технику и оборудование в Санкт-Петербурге</h1>
+      <p class="lead">Любое состояние, честная оценка за 5–10 минут, бесплатный выезд и оплата сразу или по договору. Работаем по СПб и ЛО с 2014 года.</p>
+      <div class="feats" id="heroFeats"></div>
+      <div class="cta-row"><button class="btn btn-primary">Продать технику <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></button><button class="btn btn-ghost">Узнать стоимость</button></div>
+      <div class="trust"><div class="avatars"><img src="assets/face-0.png"><img src="assets/face-2.png"><img src="assets/face-1.png"></div><span class="stars">★★★★★</span><span>4.9 из 5 · более 200 отзывов клиентов</span></div>
+    </div>
+    <div class="hero-media">
+      <img class="photo" src="assets/hero.png" alt="Склад техники">
+      <div class="float"><div class="big">10+ лет</div><div><small>на рынке СПб и ЛО</small></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- AUDIENCE -->
+<section><div class="wrap">
+  <span class="eyebrow"><span class="dot"></span>ДЛЯ КОГО</span>
+  <h2 class="h2">Кому подходит</h2>
+  <p class="sub">Работаем и с организациями, и с частными лицами — оформление и оплата подстраиваются под каждый случай.</p>
+  <div class="aud">
+    <div class="a-card org">
+      <div class="kic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"/><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"/><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"/><path d="M10 6h4M10 10h4M10 14h4M10 18h4"/></svg></div>
+      <div class="tag">Для организаций</div><h3>Договор и закрывающие документы</h3>
+      <ul id="orgList"></ul>
+      <button class="btn btn-sm" style="background:var(--accent-soft);color:var(--accent-deep)">Получить КП →</button>
+    </div>
+    <div class="a-card priv">
+      <div class="kic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+      <div class="tag">Частному лицу</div><h3>Быстро избавиться от техники</h3>
+      <ul id="privList"></ul>
+      <button class="btn btn-primary btn-sm">Продать сейчас →</button>
+    </div>
+  </div>
+</div></section>
+
+<!-- CATEGORIES -->
+<section style="background:var(--surface)"><div class="wrap">
+  <span class="eyebrow"><span class="dot"></span>КАТЕГОРИИ</span>
+  <h2 class="h2">Что мы выкупаем</h2>
+  <p class="sub">Широкий спектр техники и оборудования. Каждая категория — отдельный раздел с описанием, примерными ценами и формой связи.</p>
+  <div class="grid g4" id="catGrid"></div>
+</div></section>
+
+<!-- PROCESS -->
+<section><div class="wrap">
+  <span class="eyebrow"><span class="dot"></span>ПРОЦЕСС</span>
+  <h2 class="h2">Как мы работаем</h2>
+  <p class="sub">Весь процесс занимает от 1 часа до 1 рабочего дня — прозрачно и без бюрократии.</p>
+  <div class="steps" id="steps"></div>
+</div></section>
+
+<!-- DOCS -->
+<section style="background:var(--surface)"><div class="wrap">
+  <span class="eyebrow"><span class="dot"></span>ДОКУМЕНТЫ</span>
+  <h2 class="h2">Все способы оформления</h2>
+  <p class="sub">Приобретаем имущество клиентов в любом юридическом виде — выбираем оптимальный для вашей бухгалтерии.</p>
+  <div class="grid g4" id="docGrid"></div>
+</div></section>
+
+<!-- CTA 1 -->
+<section><div class="wrap"><div class="cta dark">
+  <div class="ring"></div>
+  <div><h3>Продайте технику уже сегодня</h3><p>Оценим бесплатно и предложим лучшую цену. Ответ за 5–10 минут.</p>
+  <div style="margin-top:20px;display:flex;gap:12px;flex-wrap:wrap"><button class="btn btn-primary">Узнать стоимость</button></div></div>
+  <div style="text-align:right"><div style="opacity:.7;font-size:13px">Звоните прямо сейчас</div><div class="phone-big">+7 (812) 555-00-00</div></div>
+</div></div></section>
+
+<!-- WHY -->
+<section><div class="wrap">
+  <span class="eyebrow"><span class="dot"></span>ПРЕИМУЩЕСТВА</span>
+  <h2 class="h2">Почему выбирают нас</h2>
+  <div class="grid g4" id="whyGrid"></div>
+</div></section>
+
+<!-- SERVICES -->
+<section style="background:var(--surface)"><div class="wrap">
+  <span class="eyebrow"><span class="dot"></span>УСЛУГИ</span>
+  <h2 class="h2">Наши услуги</h2>
+  <p class="sub">Не только скупаем, но и оказываем полный комплекс услуг по работе с техникой и оборудованием.</p>
+  <div class="grid g3" id="srvGrid"></div>
+</div></section>
+
+<!-- PRICES -->
+<section><div class="wrap">
+  <span class="eyebrow"><span class="dot"></span>ЦЕНЫ</span>
+  <h2 class="h2">Ориентировочные цены</h2>
+  <p class="sub">Стоимость зависит от состояния, объёма и модели техники. Точную цену скажем после оценки.</p>
+  <div class="ptable"><div class="thead"><span>КАТЕГОРИЯ</span><span>СОСТОЯНИЕ</span><span>ЦЕНА ОТ</span></div><div id="priceRows"></div></div>
+  <p style="font-size:12.5px;color:var(--ink3);margin-top:14px">* Точную цену скажем после оценки техники — зависит от состояния, объёма и модели.</p>
+</div></section>
+
+<!-- LICENSES -->
+<section style="background:var(--surface)"><div class="wrap">
+  <span class="eyebrow"><span class="dot"></span>ОФИЦИАЛЬНО</span>
+  <h2 class="h2">Лицензии и сертификаты</h2>
+  <p class="sub">Работаем официально по всем требованиям. Полный пакет документов для бухгалтерии и проверяющих.</p>
+  <div class="grid g4" id="licGrid"></div>
+</div></section>
+
+<!-- STATS -->
+<section><div class="wrap"><div class="stats statband" id="stats"></div></div></section>
+
+<!-- CLIENTS -->
+<section style="background:var(--surface)"><div class="wrap">
+  <span class="eyebrow"><span class="dot"></span>КЛИЕНТЫ</span>
+  <h2 class="h2">Нам доверяют</h2>
+  <p class="sub">Офисные компании, IT, госучреждения, производственные предприятия и сервисные центры.</p>
+  <div class="grid g6" id="clientGrid"></div>
+</div></section>
+
+<!-- REVIEWS -->
+<section><div class="wrap">
+  <span class="eyebrow"><span class="dot"></span>ОТЗЫВЫ</span>
+  <h2 class="h2">Отзывы клиентов</h2>
+  <div class="grid g3" id="revGrid"></div>
+</div></section>
+
+<!-- FAQ -->
+<section style="background:var(--surface)"><div class="wrap">
+  <span class="eyebrow"><span class="dot"></span>FAQ</span>
+  <h2 class="h2">Частые вопросы</h2>
+  <div class="faq" id="faq"></div>
+</div></section>
+
+<!-- CTA 2 -->
+<section><div class="wrap"><div class="cta accent">
+  <div class="ring"></div>
+  <div><h3>Получите оценку за 5–10 минут</h3><p>Оставьте заявку — наш специалист свяжется и предложит лучшую цену.</p>
+  <div style="margin-top:20px"><button class="btn" style="background:var(--bg);color:var(--accent-deep)">Получить цену →</button></div></div>
+  <div style="text-align:right"><div class="phone-big">+7 (812) 555-00-00</div><div style="opacity:.8;font-size:13px;margin-top:4px">Бесплатно по СПб и ЛО</div></div>
+</div></div></section>
+
+<!-- ABOUT -->
+<section class="about"><div class="wrap">
+  <h3>О компании и услугах</h3>
+  <p>Компания «ЭкоСкупка» предлагает услуги по скупке оргтехники и оборудования в Санкт-Петербурге и Ленинградской области. Выкупаем компьютеры, ноутбуки, серверное оборудование, радиодетали, электротехнику и промышленное оборудование. Принимаем технику в любом состоянии — рабочую, неисправную, устаревшую или списанную.</p>
+  <p>Также оказываем услуги по утилизации техники с предоставлением всех необходимых документов. Работаем как с частными лицами, так и с организациями. Возможен наличный и безналичный расчёт, а также заключение договора с закрывающими документами для бухгалтерии.</p>
+  <p>Вы можете продать оборудование быстро и выгодно — мы проведём оценку в кратчайшие сроки, организуем выезд специалиста и самостоятельно вывезем технику с объекта. Все процессы соответствуют требованиям 89-ФЗ.</p>
+</div></section>
+
+<!-- FOOTER -->
+<footer class="footer"><div class="wrap">
+  <div class="inner">
+    <div class="fbrand"><div style="display:flex;align-items:center;gap:12px"><img src="assets/logo.svg" width="42" height="42"><div><b>ЭкоСкупка</b></div></div><p>скупка и утилизация техники в СПб</p><div class="fsoc" id="footSoc"></div></div>
+    <div><h5>Скупка</h5><ul><li><a>Оргтехника</a></li><li><a>Серверное</a></li><li><a>Промышленное</a></li><li><a>Радиодетали</a></li><li><a>Драгметаллы</a></li></ul></div>
+    <div><h5>Услуги</h5><ul><li><a>Демонтаж</a></li><li><a>Вывоз имущества</a></li><li><a>Утилизация</a></li><li><a>Погрузо-разгрузка</a></li></ul></div>
+    <div><h5>Контакты</h5><ul>
+      <li class="contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13.8 10.2a14 14 0 0 0 6 6l2-2a1 1 0 0 1 1-.2 11 11 0 0 0 3.5.6 1 1 0 0 1 1 1V19a1 1 0 0 1-1 1A17 17 0 0 1 4 5a1 1 0 0 1 1-1h3.4a1 1 0 0 1 1 1 11 11 0 0 0 .6 3.5 1 1 0 0 1-.3 1z"/></svg> <a style="color:#fff;font-weight:600">+7 (812) 555-00-00</a></li>
+      <li class="contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg> <a>info@ecoskupka.ru</a></li>
+      <li class="contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> <a>Лиговский пр. 50, СПб</a></li>
+    </ul></div>
+  </div>
+  <div class="bottom"><span>© 2026 ООО «ЭкоСкупка». ИНН 7800000000. Лицензия на утилизацию №...</span><a>Политика конфиденциальности</a></div>
+</div></footer>
+
+<!-- CHAT -->
+<button class="chat-fab" id="chatFab"><span class="ci"><svg viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg></span>Оценить технику онлайн</button>
+<div class="chat-win" id="chatWin">
+  <div class="chat-hd"><img src="assets/agent.png"><div><b>Анна</b><small>онлайн · консультант ЭкоСкупки</small></div><span class="x" id="chatX">✕</span></div>
+  <div class="chat-body">
+    <div class="day">Сегодня, 14:32</div>
+    <div class="bubble bot">Здравствуйте! 👋 Меня зовут Анна. Помогу бесплатно оценить вашу технику за 5–10 минут. Что планируете продать?</div>
+    <div class="chips"><span>Оргтехника</span><span>Серверы</span><span>Радиодетали</span></div>
+    <div class="bubble usr">Списываем 15 ноутбуков и старый сервер из офиса</div>
+    <div class="bubble bot">Отлично! За партию такого объёма подготовлю оценку за пару минут. Пришлите модели или фото — рассчитаю цену и бесплатный вывоз по СПб 🚚</div>
+  </div>
+  <div class="chat-input"><input placeholder="Напишите сообщение…"><button><svg viewBox="0 0 24 24"><path d="M14.5 21.7a.5.5 0 0 0 .9 0l6.5-19a.5.5 0 0 0-.63-.64l-19 6.5a.5.5 0 0 0 0 .94l7.9 3.18a2 2 0 0 1 1.1 1.1z"/></svg></button></div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
